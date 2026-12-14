@@ -1,18 +1,22 @@
-## Getting Started
+# Conta no terminal
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Primeiro exercício da trilha de Java da DIO: um programa que simula a abertura de conta, pedindo número da conta, agência, nome do cliente e saldo pelo `Scanner`, e devolve a mensagem de boas-vindas com os dados formatados.
 
-## Folder Structure
+```java
+System.out.println("Por favor, digite o número da Conta:");
+String numero = scanner.nextLine();
+...
+System.out.println("Olá " + nome + ", obrigado por criar uma conta em nosso banco, sua agência é "
+        + agencia + ", conta " + numero + " e seu saldo R$" + saldo + " já está disponível para saque.");
+```
 
-The workspace contains two folders by default, where:
+## Rodar
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+```bash
+javac -d bin src/ContaTerminal.java
+java -cp bin ContaTerminal
+```
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+O nome do projeto (`dio-trilha-java-basico`) vem do repositório do desafio, mas o conteúdo é só este exercício.
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+> Projeto de estudo da trilha Java da DIO.
